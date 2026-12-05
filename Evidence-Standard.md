@@ -1,5 +1,7 @@
 # Evidence Standard
 
+Maintained by [Aarti S Ravikumar](https://github.com/aartisr) · [source repository](https://github.com/aartisr/kwin-city-portal) · [claim ledger](https://kwin-city.com/evidence) · [research methods](https://aartisr.github.io/kwin-city-portal/methods.html)
+
 Each claim should be labelled by what it can support:
 
 | Label | Meaning |

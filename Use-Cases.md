@@ -1,5 +1,7 @@
 # Use Cases
 
+Maintained by [Aarti S Ravikumar](https://github.com/aartisr) · [source repository](https://github.com/aartisr/kwin-city-portal) · [live portal](https://kwin-city.com/) · [research companion](https://aartisr.github.io/kwin-city-portal/)
+
 ## Journalists
 
 Start with the [Evidence Vault](https://kwin-city.com/evidence). Attribute original institutions directly and label unresolved claims.

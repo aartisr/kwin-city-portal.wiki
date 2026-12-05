@@ -1,5 +1,7 @@
 # Data and API
 
+Maintained by [Aarti S Ravikumar](https://github.com/aartisr) · [OpenAPI specification](https://kwin-city.com/openapi.json) · [source repository](https://github.com/aartisr/kwin-city-portal) · [Pages companion](https://aartisr.github.io/kwin-city-portal/)
+
 The public read-only API provides portal research context:
 
 - `GET https://kwin-city.com/api/health`

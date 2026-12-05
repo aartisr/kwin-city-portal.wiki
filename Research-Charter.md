@@ -1,5 +1,7 @@
 # Research Charter
 
+Maintained by [Aarti S Ravikumar](https://github.com/aartisr) · [source repository](https://github.com/aartisr/kwin-city-portal) · [live portal](https://kwin-city.com/) · [Pages companion](https://aartisr.github.io/kwin-city-portal/)
+
 The portal exists to make KWIN City and North Bengaluru research more inspectable, not more promotional.
 
 ## Commitments
@@ -19,3 +21,5 @@ The portal is not an official project authority. Editorial work must never imply
 Corrections should be specific, attributable, and durable. When stronger primary evidence conflicts with a portal interpretation, the primary source takes precedence and the portal should be amended with a clear record of the change.
 
 Read the live [Evidence Vault](https://kwin-city.com/evidence) for claim-level context.
+
+Related: [Evidence Standard](Evidence-Standard.md) · [Governance and Disclaimer](Governance-and-Disclaimer.md) · [Methods](Methods.md)

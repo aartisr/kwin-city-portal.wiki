@@ -1,5 +1,7 @@
 # Citation and Contribution
 
+Maintained by [Aarti S Ravikumar](https://github.com/aartisr) · [citation companion](https://aartisr.github.io/kwin-city-portal/citation.html) · [live portal](https://kwin-city.com/)
+
 Suggested citation:
 
 > KWIN City Research Portal. Independent evidence-first research on KWIN City and North Bengaluru. https://kwin-city.com/

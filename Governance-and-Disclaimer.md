@@ -1,5 +1,7 @@
 # Governance and Disclaimer
 
+Maintained by [Aarti S Ravikumar](https://github.com/aartisr) · [source repository](https://github.com/aartisr/kwin-city-portal) · [author page](https://aartisr.github.io/kwin-city-portal/author.html) · [live portal](https://kwin-city.com/)
+
 This is independent research, not an official Government of Karnataka, KIADB, or Karnataka Udyog Mitra website.
 
 Nothing published here is legal, financial, investment, engineering, survey, title, or government advice. Public records can change; verify consequential decisions with the responsible authority and qualified professionals.
